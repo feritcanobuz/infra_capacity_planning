@@ -1,0 +1,23 @@
+# Python ortamı
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Veri: ham veri GitHub'a konmaz (NixOS kuralı)
+data/
+*.parquet
+*.csv
+
+# Gizli bilgiler (şifre, token)
+.env
+
+# Kişisel çalışma notları
+CLAUDE.md
+.claude/
+
+# Fizibilite çalışması (yerelde kalır)
+flagship/
+NIXOS_FEASIBILITY_REPORT.md
+
+# Editör ayarları
+.vscode/
