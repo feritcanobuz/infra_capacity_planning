@@ -1,0 +1,13 @@
+services:
+  db:                                        # servisin adı
+    image: timescale/timescaledb:latest-pg17 # PostgreSQL 17 + TimescaleDB imajı
+    container_name: infra-db                 # konteynerin adı
+    env_file: .env                           # kullanıcı, şifre ve veri tabanı adı buradan okunuyor
+    ports:
+      - "5432:5432"                          # bilgisayarın:konteynerin portu
+    volumes:
+      - pgdata:/var/lib/postgresql/data      # veri tabanı dosyaları volume'da duruyor
+    restart: unless-stopped                  # bilgisayar açılınca kendiliğinden başlıyor
+
+volumes:
+  pgdata:                                    # volume'un adı
